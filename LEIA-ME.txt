@@ -1,0 +1,33 @@
+GYMM PWA 5.0: um app só, para iPhone e Android, pelo mesmo link
+
+O QUE É
+O GYMM é um app web instalável (PWA). Depois da primeira abertura ele funciona offline, guarda tudo no seu aparelho (sem conta e sem servidor) e abre em tela cheia pelo ícone da tela de início.
+
+1) PUBLICAR (uma vez, no computador, uns 5 minutos)
+Netlify, o mais simples:
+  a. Crie uma conta grátis em netlify.com.
+  b. Abra app.netlify.com/drop e arraste este ZIP lá, sem descompactar. Se aparecer "Claim" (reivindicar o site), toque nele: sem isso o endereço expira.
+  c. Em Site configuration > Change site name, escolha um nome fácil. Depois NÃO troque: os dados do aparelho ficam presos a esse endereço.
+Alternativa, GitHub Pages: crie um repositório público, envie os arquivos da raiz (index.html, sw.js, manifest.webmanifest e os três ícones) e ative Settings > Pages > Deploy from a branch > main > /root.
+
+2) INSTALAR NO IPHONE
+Abra o endereço no Safari > Compartilhar > Adicionar à Tela de Início > deixe ligado "Abrir como app web" > Adicionar. Use sempre pelo ícone novo: o Safari e o ícone guardam dados separados.
+
+3) INSTALAR NO ANDROID
+Abra o endereço no Chrome > menu (três pontos) > Instalar app (ou Adicionar à tela inicial). Abra pelo ícone.
+
+4) ATUALIZAR
+Na Netlify: abra o seu site > Deploys > arraste o ZIP novo. O endereço e os dados continuam os mesmos. No app: Perfil > Verificar atualização (ou feche e abra o app duas vezes).
+
+5) BACKUP E TROCA DE APARELHO
+Perfil > Backup e restauração > Salvar: copie o texto ou baixe o arquivo .json. Para restaurar, cole o texto no campo e toque em Restaurar. Faça backup de vez em quando: é o seu seguro.
+
+LIMITES HONESTOS DO PWA (iPhone e Android)
+- Não há notificações em segundo plano, Live Activity nem Ilha Dinâmica. A pílula e os avisos existem só dentro do app.
+- Com a tela apagada o app é suspenso. Treino, descanso e cardio contam pelo horário salvo (início, pausa, fim): ao religar, o tempo aparece certo. O aviso de fim de descanso só toca com o app aberto.
+- Distância por GPS: ainda não está nesta versão. Quando entrar, só acompanhará o percurso com a tela ligada e marcará lacunas.
+- Manter a tela acesa (opção no cardio) depende do navegador (iPhone com iOS 16.4 ou mais, Chrome no Android) e gasta mais bateria.
+- O app não toca áudio escondido nem usa truques para ficar vivo: a sua música não é afetada.
+- Os dados ficam no navegador do aparelho. Se você apagar os dados do site ou desinstalar, perde tudo sem backup.
+
+Mais detalhes em docs/: CHANGELOG.txt, ROTEIRO-DE-TESTE.txt e BALANCO-E-CHECKPOINT.txt.
